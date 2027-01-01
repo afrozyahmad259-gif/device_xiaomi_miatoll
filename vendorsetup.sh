@@ -2,7 +2,7 @@
 git clone https://github.com/afrozyahmad259-gif/android_vendor_xiaomi_miatoll.git -b main vendor/xiaomi/miatoll
 
 # Kernel
-git clone https://github.com/Michikoextv2/android_kernel_xiaomi_sm6250.git -b lineage-24.0 kernel/xiaomi/sm6250 --depth 1
+git clone https://github.com/Aciss21/kernel_xiaomi_sm6250.git -b main kernel/xiaomi/sm6250 --depth 1
 
 # Miui camera
 git clone https://github.com/kardebayan/android_vendor_xiaomi_miuicamera-miatoll.git vendor/xiaomi/miuicamera-miatoll
